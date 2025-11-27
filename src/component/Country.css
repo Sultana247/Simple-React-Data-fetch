@@ -1,0 +1,10 @@
+.country{
+    border: 2px solid seagreen;
+    border-radius: 8px;
+    margin: 15px;
+    padding: 24px;
+}
+.visited{
+    background-color: skyblue;
+    color: white;
+}
